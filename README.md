@@ -32,7 +32,8 @@ DVAI performs Bayesian logistic regression with missing covariates through alter
 Run the following scripts from the project root:
 
 - `simulation_main.py`: simulation experiments.
-- `support2_main.py --run`: SUPPORT2 experiments with naturally missing covariates; 
+- `scripts/test/parameter_test.py`: Sensitivity analysis of masked Langevin parameters. 
+- `support2_main.py --run`: SUPPORT2 experiments with naturally missing covariates.
 ## Baseline references
 
 - MICE: https://scikit-learn.org/stable/modules/generated/sklearn.impute.IterativeImputer.html
